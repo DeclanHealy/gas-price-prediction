@@ -1,0 +1,7 @@
+.github/
+HealyGTCSfinal.zip
+A.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
